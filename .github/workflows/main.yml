@@ -3,8 +3,8 @@ name: CI/CD Pipeline - Login App
 on:
   push:
     branches:
-      - main
-      - dev
+     # - main
+     # - dev
 
 permissions:
   contents: write
