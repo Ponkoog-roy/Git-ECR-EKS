@@ -206,9 +206,3 @@ docker compose up -d --build
 
 MIT
 
----
-
-## 👤 Author
-
-**Rezaul Karim**
-- GitHub: [@webrezaul](https://github.com/webrezaul)
